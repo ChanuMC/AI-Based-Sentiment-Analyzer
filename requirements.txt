@@ -1,0 +1,26 @@
+# Core Libraries
+
+transformers
+datasets
+
+# Data Processing
+
+numpy
+pandas
+
+# Visualization
+
+matplotlib
+seaborn
+
+# Machine Learning Evaluation
+
+scikit-learn
+
+# Optional (recommended for better performance)
+
+torch
+
+# Optional (for notebook environment)
+
+jupyter
